@@ -41,7 +41,7 @@ First 2 encoders affect the rhythm.
 
 **Encoder #1 selects the phase**, and each sequencer gets shifted by a multiple of that phase. Default value is 0, so nothing is shifted. Now if you change it to 1 the first sequencer still runs without any offset, the second one is shifted by 1, the third one is shifted by 2 and the forth one is shifted by 3. If you set the phase to 2 everything will be shifted by 0/2/4/6, etc etc. This creates interesting variations even when using binary clock divisions.
 
-**Encoder #2 switches between 16 predefined sets of divisions **for the step sequencers. They are arranged in such manner that the last 8 are the reflections of the first 8. This lets you try things where the fastest sequencer has the smallest influence and the slowest sequencer has the biggest influence - or the exact opposite. Phase, however, is always applied in the same order, so when you start combining different phase with different division presets the number of possible combinations is huge.
+**Encoder #2 switches between 16 predefined sets of divisions** for the step sequencers. They are arranged in such manner that the last 8 are the reflections of the first 8. This lets you try things where the fastest sequencer has the smallest influence and the slowest sequencer has the biggest influence - or the exact opposite. Phase, however, is always applied in the same order, so when you start combining different phase with different division presets the number of possible combinations is huge.
 
 Here are the predefined division sets:
   
