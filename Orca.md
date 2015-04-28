@@ -14,7 +14,7 @@ In practical terms you probably won't need to remember any of this - you can sim
 
 **To make things more interesting** what actually happens is that CV A and CV B might not use all of the sequencers. This is controlled by the encoder #4 - it selects one of the pre-defined 16 mixing settings (1 means that sequencer is included when calculating the note):
 
-**CV A CV B  **
+**CV A CV B**  
 1111 0001  
 1110 0001  
 1100 0011  
